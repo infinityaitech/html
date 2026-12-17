@@ -1,0 +1,357 @@
+:root {
+    --brand: #a50044;
+    --brand-dark: #7d0033;
+    --blue: #004d98;
+    --dark: #10213a;
+    --light: #f6f7fb;
+    --white: #ffffff;
+    --text: #243044;
+    --muted: #667085;
+    --border: #d9deea;
+    --radius: 12px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: var(--text);
+    background: linear-gradient(180deg, #fff 0, var(--light) 100%);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+    padding: 0.75rem 1rem;
+    color: var(--white);
+    background: var(--dark);
+    border-bottom: 4px solid var(--brand);
+    box-shadow: 0 4px 12px rgba(16, 33, 58, 0.18);
+}
+
+header h1 {
+    margin: 0;
+    font-family: "Montserrat", Georgia, serif;
+    font-size: clamp(1.25rem, 5vw, 2rem);
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+header > p {
+    margin: 0;
+    color: #f9cedd;
+    font-size: 0.875rem;
+    font-style: italic;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.35rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav a {
+    display: inline-block;
+    padding: 0.45rem 0.75rem;
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 999px;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus,
+nav a[aria-current="page"] {
+    background: var(--brand);
+}
+
+nav a:focus,
+.btn:focus,
+button:focus,
+input:focus,
+textarea:focus,
+a:focus {
+    outline: 3px solid #f5b6ce;
+    outline-offset: 3px;
+}
+
+main {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+}
+
+section {
+    position: relative;
+    margin-bottom: 1.5rem;
+    padding: 1.25rem;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    box-shadow: 0 4px 12px rgba(16, 33, 58, 0.08);
+}
+
+h1,
+h2,
+h3 {
+    color: var(--dark);
+}
+
+h2 {
+    margin: 0 0 0.75rem;
+    font-family: "Montserrat", Georgia, serif;
+    font-size: 1.5rem;
+    line-height: 1.25;
+    letter-spacing: 0.5px;
+}
+
+p {
+    margin-top: 0;
+}
+
+a {
+    color: var(--blue);
+}
+
+a:hover {
+    color: var(--brand);
+}
+
+figure {
+    margin: 1rem 0;
+    overflow: hidden;
+    background: var(--light);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+figure img {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    border-radius: var(--radius) var(--radius) 0 0;
+    box-shadow: 0 8px 20px rgba(16, 33, 58, 0.12);
+}
+
+figcaption {
+    padding: 0.75rem 1rem;
+    color: var(--muted);
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+section > img {
+    width: 100%;
+    margin: 1rem 0;
+    border: 4px solid var(--white);
+    border-radius: var(--radius);
+    box-shadow: 0 8px 20px rgba(16, 33, 58, 0.16);
+}
+
+ul,
+ol {
+    padding-left: 1.25rem;
+}
+
+main ul li,
+main ol li {
+    margin-bottom: 0.35rem;
+}
+
+ol {
+    border-left: 3px solid var(--brand);
+}
+
+ol li {
+    padding-left: 0.35rem;
+}
+
+table {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-collapse: collapse;
+    background: var(--white);
+}
+
+caption {
+    padding: 0.75rem;
+    color: var(--muted);
+    font-weight: 600;
+    text-align: left;
+}
+
+th,
+td {
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    text-align: left;
+}
+
+thead th,
+thead tr:first-child th {
+    color: var(--white);
+    background: var(--dark);
+}
+
+tbody tr:nth-child(even) {
+    background: #f2f4f8;
+}
+
+tbody tr:hover {
+    background: #fdeaf2;
+}
+
+fieldset {
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+input,
+textarea,
+button {
+    font: inherit;
+}
+
+input,
+textarea {
+    width: 100%;
+    max-width: 600px;
+    padding: 0.65rem 0.75rem;
+    color: var(--text);
+    background: var(--white);
+    border: 1px solid #b7bfd0;
+    border-radius: 8px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button,
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.25rem;
+    color: var(--white);
+    background: var(--brand);
+    border: 0;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+button:hover,
+button:focus,
+.btn:hover,
+.btn:focus {
+    background: var(--brand-dark);
+    transform: translateY(-2px);
+}
+
+footer {
+    margin-top: 1rem;
+    padding: 1.25rem 1rem;
+    color: var(--white);
+    background: var(--dark);
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+}
+
+hr,
+body > br {
+    display: none;
+}
+
+@media (min-width: 768px) {
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.75rem 2rem;
+    }
+
+    header h1 {
+        text-align: left;
+    }
+
+    nav ul {
+        margin: 0;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    section {
+        padding: 1.5rem;
+    }
+}
+
+@media (min-width: 992px) {
+    main {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem;
+    }
+
+    main section {
+        margin-bottom: 0;
+    }
+
+    main section:first-child,
+    main section:nth-of-type(3),
+    main section:nth-of-type(5) {
+        grid-column: 1 / -1;
+    }
+
+    section > img,
+    figure {
+        max-width: 850px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
